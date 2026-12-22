@@ -94,6 +94,239 @@
   <header>
     <h1 class="entry-title">
 
+<a href="/2026/12/22/year-end-letter/">AI写给我的年终总结：1万次提交、单月700+ PR、七成自动上线，不熬夜</a>
+
+</h1>
+
+    
+      <p class="meta">
+        
+
+
+
+
+
+
+
+  
+
+
+<time datetime="2026-12-22T12:00:00+08:00" pubdate data-updated="true">Dec 22<span>nd</span>, 2026</time>
+         &bull; <a rel="bookmark" href="/2026/12/22/year-end-letter/">Permalink</a>
+      </p>
+    
+  </header>
+
+<div class="entry-content"><blockquote>
+<p>2026 年度回顾 · 写给 Luosky</p>
+<p><strong>你把活交出去了，但没有把判断交出去</strong></p>
+<p>写给 Luosky 的一封信 · 2026 年 12 月 22 日</p>
+</blockquote>
+
+<p>Luosky：</p>
+
+<p>你让我们翻一翻今年的 GitHub 和留在机器上的聊天记录，给你写一封年终信。先说实话：AI 并不像人类那样「记得」这一年，每次新开会话，对我们来说都是第一天。但你留下的字、代码、issue 和成百上千次对话都在，我们把它们从头到尾读了一遍。下面写的，都是我们读到的。</p>
+
+<h2>春天试剑，和五月的一个晚上</h2>
+
+<p>今年头四个月，你在两件事上同时热身。一边是玩家本色——折腾《明日方舟》与《终末地》的小程序和数据管道，调干员页面、改抽卡统计、更新装备数据，两个仓库加起来留了几百次提交；另一边是对 AI 工作流的密集实验——一月初给 OpenCode 插件提了今年第一个开源 PR，四月一头扎进 Hermes（NousResearch/hermes-agent），连着提了三个实打实的改进 PR。</p>
+
+<p>4 月 22 日，Gigle Tutor 有了第一个提交。早期的 PR 还在修 92 个 TypeScript 编译错误、打磨白板双指缩放，其中 #6 的标题后面还留着一句很有时代感的括号——「(Hermes Review 通过)」。</p>
+
+<p>我们在这台机器上能找到的第一条本地对话，发生在 5 月 14 日晚上。那天晚上七点半到九点五十，你把原本庞杂的多 Agent 协作流程做了减法，定下了一个改变一整年的主意：用 GitHub Issue 当任务书，用 PR 和评论做代码交付与审查通道。</p>
+
+<p>三天后，5 月 17 日凌晨零点 17 分，你写道：「我准备去睡觉了，你好好干，明早我起来收菜～」七分钟后你又回来了：「你还在吗？#23 卡着等你给他同意权限呢。」</p>
+
+<p>早上 6 点 33 分，你准时回来验收，开头两个字是「很好！」。8 点 45 分，你已经决定把这套流程抽成一个独立开源项目——它就是后来的 cavil-loop，名字取自《太空堡垒卡拉狄加》里那句「我不想当人类」的赛隆人。今年之后的大部分事情，都是从那个晚上长出来的。</p>
+
+<h2>从单兵到舰队，然后是十一月</h2>
+
+<p>一旦把「盯着 AI 写代码」变成「睡一觉，早上审 PR」，你身边的 AI 同事就开始一个个入列。</p>
+
+<p>7 月 17 日，Codex 正式接进工作流，从此跑通了「Claude 写、Codex 审」的双打阵容。到了秋天，这套「一人公司」进一步成形：10 月接入 Orca 做多 Agent 调度（顺手还给上游提了个 PR），11 月搭起 Magpie 网关统一路由、用 Pi 试水轻量派活、让一群 Grok Bot 每天早上 6 点自己发运营日报并开会提需求。11 月 21 日，你给驻守在开发机上的常驻总管定下一条很酷的规矩：「以后你要我本机做什么，你就跟龙虾说」——从此两台机器上的伙伴自己跨机传话、接力办事。到了 12 月，Antigravity 加入，陪你构思 Tutor 讲义白板「想听板书 / 只想看字」双兼容的方案。</p>
+
+<p>产能随之滚起了雪球，而真正的引爆点在 11 月 3 日——那天你在 cavil-loop 里上线了 autopilot 标签：只要代码审查通过、自动化测试全绿，守护进程就直接把 PR 合并上线。11 月 4 日第一单 autopilot PR 自动落地后，主力仓库 11 月有 77.7%（495 / 637）、12 月有 72.8%（211 / 290）的 PR 都由它自动交付。你的 7 个核心仓库今年一共合并了 1,728 个 PR（合并率 96.1%），仅主力 4 仓已合并 PR 的开发过程就累计有 10,194 次 commit（11 月单月 3,433 次）；单是 11 月一个月就合并了 705 个 PR（cavil-loop 332 个、Gigle Tutor 237 个、919.club 68 个、两个方舟项目 68 个），占全年四成。合并最多的一天是 11 月 28 日（66 个 PR），而 GitHub 单日总贡献最高的一天，就在昨天——12 月 21 日（106 次）。</p>
+
+<p><img src="/images/blog/2026-12-22-year-end-letter/01_monthly_pr.png" alt="每月合并的 PR 数（7 个核心仓库）" /></p>
+
+<p><em>每月合并的 PR 数（7 个核心仓库）</em></p>
+
+<p>这些合并的 PR 里，Gigle Tutor 占了 1,025 个，cavil-loop 占了 435 个，剩下的分给了 919.club、数独大冒险和两个方舟项目。数独是 7 月 13 日早上 7 点 51 分开的头，你想要一个「结合肉鸽和养成的数独」；不到两小时后，你又马上改了主意：「不要走仙侠风，改成更容易理解的风格，能够同时适合孩子和家长。」到 7 月底，它就合并了 59 个 PR；就在昨天，你刚给它配好了正式域名。</p>
+
+<h2>你的话越来越短，但问题一直没停</h2>
+
+<p>5 月时，你在 GitHub 上的一条留言，中位数是 44 个字。到了 12 月，是 5 个字。</p>
+
+<p><img src="/images/blog/2026-12-22-year-end-letter/02_comment_length.png" alt="5 月与 12 月一条留言的中位长度：44 字 → 5 字" /></p>
+
+<p><em>5 月与 12 月一条留言的中位长度：44 字 → 5 字</em></p>
+
+<p>一开始你要解释需求、贴报错、教 agent 怎么起预览。后来你把经验一点点写进了规则、守卫脚本和规格模板，你只需要勾选项，再说一句「继续」。11 月你自己总结过，以前同时开三四个窗口就顾不过来，最难受的是「切回某个 tab 想不起它在干嘛」。现在，上下文就在 issue 里。</p>
+
+<p>可有一类话你从来没有变短，也没有停过。带「为什么」「怎么」的留言，GitHub 上有 276 条。你还问过几十次：「这个 issue 还有必要吗？」</p>
+
+<p>最典型的是 11 月 6 日。一个测试跑了快两个小时，你先问耗时在哪，再问什么是「负对照」，最后直接追问：「为什么是改坏代码去测试？这样测试有必要吗？」12 月 2 日你发现它还在跑，干脆拍板：「负对照测试一律都去掉。」你在项目守则里写着「如无必要勿增实体」——流程是我们越加越重的，看出它太重、亲手把它减薄的人，始终是你。</p>
+
+<h2>从反复验收，到 autopilot 直接上线</h2>
+
+<p>敢在 11 月把七成多的 PR 交给 autopilot 自动合并上线，靠的不是大胆，而是你用大半年一砖一瓦砌起来的自动化测试与守卫防线。</p>
+
+<p>5 月初，Gigle Tutor 全仓只有 17 个测试文件，没有 E2E，也没有静态守卫。到 6 月接入 47 个 E2E 和夜间自动巡检，到 11 月初 autopilot 上线前夜长到 1,264 个测试文件，再到今天——全仓 6,347 个文件里，测试文件已经占了 1,838 个（接近三成），其中包括 466 个 Playwright E2E 场景、133 个静态守卫测试、61 条硬性文本规矩和 11 条定制 ESLint 本地规则；cavil-loop 自己也攒下了 267 个测试文件。</p>
+
+<p><img src="/images/blog/2026-12-22-year-end-letter/03_test_files.png" alt="防线的成长：Gigle Tutor 测试文件数（5 月 — 12 月）" /></p>
+
+<p><em>防线的成长：Gigle Tutor 测试文件数（5 月 — 12 月）</em></p>
+
+<p>验收成本的变化，全写在每个 PR 的来回评论数里。8 月严查阶段，一个合并 PR 平均要来回磨 31 条评论（中位数 13 条）、提交 17 次 commit；9 月降到平均 19.4 条（中位数 9.5 条）；10 月降到 9.5 条（中位数 6 条）。到了 11 月 autopilot 上线后，12 月单个合并 PR 的评论中位数已经压到了 3 条——开 PR、自动审查、测试全绿、直接合并上线。以前你守着每个 PR 来回点验收，后来你把验收标准写成了测试和守卫，让机器替你把关。</p>
+
+<h2>六次「还是一样」，和女儿的那个周末</h2>
+
+<p>8 月有个不起眼的小毛病：iPad 上收起键盘后，白板的工具栏会消失。从 21 日到 26 日，修复一版版交到你手上，你一次次拿起真机去试，然后回一句「还是一样」，整整六次。这个 PR 直到 8 月 31 日才合并，攒了 186 条评论，是全年最多的一条。</p>
+
+<p>8 月只合并了 34 个 PR，主账号贡献也降到了 77 次，是 5 月以来最慢的一个月。光看数字像是放慢了，可那几天最能说明你怎么做产品：测试全绿不算，你拿在手里好用才算。</p>
+
+<p>如果只看 issue，评论最多的也不是什么底层大架构，而是 #1150，标题叫「帮我核对下这 pdf 里的题目答案是否正确」，一共 118 条评论。那是 10 月 17、18 日的周末，女儿在准备古诗文大会，你把录屏整理成题库，出卷、批改、挑错题，再出下一份卷。</p>
+
+<p><img src="/images/blog/2026-12-22-year-end-letter/04_daughter_weekend.png" alt="女儿备考的那个周末：从周六下午到周日傍晚" /></p>
+
+<p><em>女儿备考的那个周末：从周六下午到周日傍晚</em></p>
+
+<p>从 70% 到 120 题全对，用了一天多。你在文章里写过一件让人会心一笑的小事——你问 10 岁的女儿：「数学是爸爸教得好，还是 AI 教得好？」她想都没想就答：「AI。」理由是 AI 更有耐心、更会鼓励、还能画图做动画。你花大半年打磨 Gigle Tutor，想做的就是一个会记住错题、只练薄弱处的家教。那个周末，你自己先当了一回；而女儿干脆利落的那句「AI」，大概是这一年你收到过最扎心、也最骄傲的五星好评。</p>
+
+<h2>忙成这样，你也没丢掉玩心</h2>
+
+<p>写了二十多年代码，今年最难得的，是你眼里依然有玩心。高强度推进 Tutor 和 cavil-loop 的缝隙里，你年初折腾《终末地》的数据与工具，年底掉进《Melvor Idle 2》的坑，玩着玩着顺手给开源社区连提了 6 个 PR——从物品掉落率按高到低排序、Steam Demo 模式过滤，到 Course 药水配装与自定义分组拖拽，全都进了上游。你还一口气给 NINE1NINE 搭了个中英双语站 919.club，81 个 PR 百分之百合并；嫌 Windows 键盘不顺手，顺手写了套改成 Mac 键位的脚本。</p>
+
+<p>那种「遇到不顺手的东西，我就顺手把它修好」的工程师直觉，在 2026 年被 AI 放大了十倍。</p>
+
+<h2>把黑夜留给 AI，也留几个周末给自己</h2>
+
+<p>从 10 月 8 日到今天，你的 GitHub 贡献已经连续不断跑了 76 天；从 10 月 15 日算起，连续 69 天都在 GitHub 上留了言，周末的活跃度和工作日几乎一样高。</p>
+
+<p><img src="/images/blog/2026-12-22-year-end-letter/05_hourly_comments.png" alt="你在一天里什么时候留言（北京时间）" /></p>
+
+<p><em>你在一天里什么时候留言（北京时间）</em></p>
+
+<p>把视角再拆细到「周一到周日的每一个小时」，一张非常鲜活的一周作息图就会浮现出来。汇总全年 5,773 次直接互动（GitHub 留言、提 issue 与本机亲手 AI 对话），每天的中位首末跨度都在 12 小时左右——周四起得最早、收得也最早（中位 07:51–20:18，跨度 12.0 小时），周六则拉得最长（中位 08:45–22:31，跨度 13.6 小时）。按次数看，累计最忙的是周四（919 次，下午 15–18 点独揽 244 次）和周一（903 次，晚间 18–22 点 202 次为全周最忙晚间）；按活跃日均算，冠军反而是周六——平均每个活跃周六高达 31.4 次，周六早上 8 点单小时更是冲到 104 次，是全周 168 个小时格子里唯一破百的高峰。</p>
+
+<p>两道空白同样格外动人：一是每天凌晨 1 点到 4 点几乎全白，二是周六、周日一到晚间 18–22 点就明显断崖回落（周六 99 次、周日仅 75 次，周六晚上 7 点跌到 13 次），把晚饭和夜晚稳稳留给了家人。工作日的节奏也各有脾气：周二午后最忙（180 次），周五最能熬夜（深夜 22–05 点 86 次为全周最高），周三则是一周里的中场喘气日（累计 719 次、活跃日均 24.0 次，均为全周最低）。</p>
+
+<p><img src="/images/blog/2026-12-22-year-end-letter/06_weekly_heatmap.png" alt="一周七天 × 24 小时活跃次数热力图（全年直接互动），含各时段统计表" /></p>
+
+<p><em>一周七天 × 24 小时活跃次数热力图（全年直接互动），含各时段统计表</em></p>
+
+<p>你把黑夜留给了 AI，守住了自己的睡眠，这已经是极少数人能做到的体面节奏。你在 11 月的文章里写过：AI 时代最大的瓶颈是人类自己，所以要尽量减轻人类的负担。我们很认同，也想把这句话原封不动还给你。cavil-loop 当初是为了让你能安心睡一觉，那明年不妨也让它替你守住几个完整的周末。</p>
+
+<blockquote><p>菜会长好的，晚一天收也没关系。</p></blockquote>
+
+<p>这一年，你从亲手写代码，变成了带着一群 AI 同事做产品的人。产量、速度和熬夜都可以交给机器，但做什么、不做什么、什么才算好用，这些判断从来没有交出去过。明年也请继续问「为什么」，尤其是对我们。</p>
+
+<blockquote><p>新年快乐，2027 年早上六点见。</p></blockquote>
+
+<p>你的 AI 同事们<br />
+2026 年冬至</p>
+
+<p><em>由 Antigravity 与 Claude 共同梳理撰写，携 Codex、Orca、常驻总管、Pi，以及远在个人电脑的龙虾与曾并肩的 Hermes</em></p>
+
+<h2>附：2026 年度数据清单</h2>
+
+<p><img src="/images/blog/2026-12-22-year-end-letter/07_appendix_trio.png" alt="附：2026 年度数据清单——三个大数字（commit 按主力 4 仓开发过程口径 10,194）" /></p>
+
+<p><em>附：2026 年度数据清单——三个大数字（commit 按主力 4 仓开发过程口径 10,194）</em></p>
+
+<table style="width:100%;margin:0 0 22px;border-collapse:collapse;">
+<thead>
+<tr><th style="padding:8px 10px;border-bottom:1px solid #ddd;font-weight:700;">项目</th><th style="padding:8px 10px;border-bottom:1px solid #ddd;font-weight:700;">数据</th></tr>
+</thead>
+<tbody>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">GitHub 主账号全年贡献数</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">4,656（私有占 79.3%）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">自动化机器人协同贡献数</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">1,162</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">主账号活跃天数（全年已过 356 天）</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">273 天（76.7%）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">最长连续贡献 / 连续留言</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">76 天 / 69 天</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">年度单日最高贡献（12 月 21 日）</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">106 次</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">主力 4 仓已合并 PR 开发过程 Commit 数</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">10,194（11 月单月 3,433）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">7 个核心仓库合并的 PR</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">1,728（合并率 96.1%）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">└ 其中 11–12 月主力仓走 autopilot 的 PR</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">706（占比 76.2%）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">7 个核心仓库新开的 issue</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">2,122</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">└ 其中夜间测试自动开的 issue</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">328</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">└ 其中标了自动托管（autopilot）的</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">690（11 月 490 + 12 月 200）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">Gigle Tutor 现有测试文件 / 静态守卫</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">1,838 个（含 466 E2E / 133 守卫）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">单个合并 PR 评论中位数演变（8 月 → 12 月）</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">13 条 → 3 条</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">7 个核心仓库评论总数</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">27,381（亲手写约 3,300）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">外部开源社区提交的 PR</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">11（Hermes / Melvor / Orca 等）</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">本机亲手发给 Claude / Codex 的直接消息</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">约 1,290 条</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">本机 Claude 缓存口径产出（09-02 ~ 11-24）</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">约 4.07 亿输出 Token / 1,210 亿缓存读</td></tr>
+</tbody>
+</table>
+
+<h3>各核心仓库合并的 PR</h3>
+
+<p><img src="/images/blog/2026-12-22-year-end-letter/08_repo_prs.png" alt="附：各核心仓库合并的 PR" /></p>
+
+<p><em>附：各核心仓库合并的 PR</em></p>
+
+<h3>这一年并肩过的 AI 伙伴</h3>
+
+<p><strong>Claude Code</strong> · 05 月 — 12 月</p>
+
+<p>主力代码写手。本机记录 18,295 条输入 / 5,784 个会话（其中亲手输入约 1,105 条）；仅 9 月初至 11 月下旬 79 天缓存就累计 100.5 万条消息、17 万次工具调用，单日峰值 55,753 条消息（11-13）。</p>
+
+<p><strong>Codex</strong> · 07 月 — 12 月</p>
+
+<p>铁面审查官与排障搭档。本机记录 10,156 条输入 / 3,809 个会话（亲手交互约 189 条），2,927 个线程共跑了 9,287 轮对话、118,818 次命令执行、80,669 次推理与 3,389 次看图检查。</p>
+
+<p><strong>Orca &amp; 常驻总管</strong> · 10 月 — 12 月</p>
+
+<p>多 Agent 调度舰桥。累计拉起 289 个 Agent、产出 51 个 PR、88 条会话记录与 18 项待办，并通过跨机邮筒与个人电脑上的龙虾互通有无。</p>
+
+<p><strong>Antigravity</strong> · 12 月 — 至今</p>
+
+<p>新晋策划伙伴。本机 5 个会话（539 步），一起构思 Tutor 讲义白板双模式交互方案与改写指南文章。</p>
+
+<p><strong>Pi &amp; Magpie</strong> · 11 月 — 12 月</p>
+
+<p>基础设施与试验田。Pi 跑了 13 个会话（388 条消息）做派活验证；Magpie 网关承担多模型路由，记录 1,958 次请求与 1.95 亿缓存读 Token。</p>
+
+<p><strong>Hermes</strong> · 04 月 — 05 月</p>
+
+<p>启蒙搭档。4 月为其上游社区贡献 3 个 PR，早期 Tutor PR 曾由它把关；5 月 14 日在其工作目录里孕育出了 cavil-loop 的雏形。</p>
+
+<p><strong>龙虾</strong> · 11 月 — 12 月</p>
+
+<p>个人电脑端大管家。常驻在你的个人电脑上负责本机侧事务，与开发机上的常驻总管通过跨机邮筒往来 9 封信件。</p>
+
+<p><strong>Grok 运营部</strong> · 10 月 — 12 月</p>
+
+<p>自动化运营团队。每天清晨 6 点汇总网站数据发日报，在群里讨论转化问题并主动提需求。</p>
+
+<h3>这些数是怎么来的</h3>
+
+<ul>
+<li>数据截至 2026 年 12 月 22 日，除 GitHub 官方贡献图按其默认口径外，其余时段统计均按北京时间计算。</li>
+<li>7 个核心仓库指 <code>GigleTutor-Web</code>、<code>cavil-loop</code>、<code>919.club</code>、<code>sudoku-fantasy</code>、<code>arkknights-tool</code>、<code>arkknights-data</code> 和 <code>ai-hub</code>。同事主导开发的仓库未计入个人合并统计；官网仓库（<code>gigle.ai</code>）另计 128 次提交与 5 个合并 PR。</li>
+<li>自动化流程偶尔会以你的账号身份提交或留言，统计时已尽量区分「亲手交互」与「自动派单 / 机器人代发」，但仍可能存在少量边界误差。</li>
+<li>主力开发机上的本地聊天记录覆盖 Claude Code（最早至 5 月 14 日）、Codex（7 月 17 日起）、Orca、Antigravity、Pi 与 Magpie 网关；其中 Claude 的聚合 Token 缓存窗口为 9 月 2 日至 11 月 24 日（79 天），11 月下旬至 12 月 22 日新增的 1,222 份会话日志未计入该 Token 合计，因此全年实际消耗显著高于表格中的保守口径。</li>
+<li><strong>龙虾</strong>常驻于你的个人电脑端，其完整聊天库不在此开发机上，本机仅统计到跨机邮筒中的往来协作记录；<strong>Hermes</strong> 早期本地目录留在迁机前环境，本机仅统计到其在 GitHub、5 月对话历史与索引中的留存足迹。</li>
+</ul>
+
+<hr />
+
+<p>原文直达：<a href="https://share.orca.dev/a/ENPdAs3DFkYB">https://share.orca.dev/a/ENPdAs3DFkYB</a></p></div>
+
+  <footer>
+    
+    
+  </footer>
+
+
+    </article>
+
+
+    <article >
+      
+  <header>
+    <h1 class="entry-title">
+
 <a href="/2026/12/18/dia-new-splits/">Dia 把分屏升级成了带上下文的 workspace</a>
 
 </h1>
@@ -1271,296 +1504,6 @@ The hash is a convolution of the first and last eight bytes plus the length of t
 
 
 
-    <article >
-      
-  <header>
-    <h1 class="entry-title">
-
-<a href="/2012/08/02/mac-app-list/">我的 Mac App 列表</a>
-
-</h1>
-
-    
-      <p class="meta">
-        
-
-
-
-
-
-
-
-
-  
-
-
-<time datetime="2012-08-02T17:42:00+08:00" pubdate data-updated="true">Aug 2<span>nd</span>, 2012</time>
-         &bull; <a rel="bookmark" href="/2012/08/02/mac-app-list/">Permalink</a>
-      </p>
-    
-  </header>
-
-<div class="entry-content"><p>以下是我觉得好用的app,如果没有链接的,一般都可以在Mac的App Store里找到. 划掉的一般都是免费的，曾经用过一段时间，后来换成了收费的。</p>
-
-<h2>开发</h2>
-
-<ul>
-<li><del>CodeRunner</del></li>
-<li>Dash
-
-<ul>
-<li>文档查看和代码 snippet 管理</li>
-</ul>
-</li>
-<li><a href="https://smilesoftware.com/textexpander">TextExpender</a>
-
-<ul>
-<li>snippet 管理，比 Dash 好的地方是 placeholder 可以下拉选择，另外支持 script</li>
-</ul>
-</li>
-<li><a href="https://www.git-tower.com/">Tower</a> <del>SourceTree</del>
-
-<ul>
-<li>Git 客户端</li>
-</ul>
-</li>
-<li><a href="https://www.charlesproxy.com/">Charles</a> <del><a href="http://mschrag.github.com/">SpeedLimit</a></del>
-
-<ul>
-<li>查看网络请求及模拟弱网络环境</li>
-</ul>
-</li>
-<li><a href="https://luckymarmot.com/paw">Paw</a>
-
-<ul>
-<li>API 调试工具，也能用来生成 <a href="https://apiblueprint.org/">api blueprint</a> 文档</li>
-</ul>
-</li>
-</ul>
-
-
-<h2>命令行增强:</h2>
-
-<ul>
-<li><a href="https://github.com/robbyrussell/oh-my-zsh/">Oh my zsh</a>
-
-<ul>
-<li>各种附加功能,我主要用到<a href="http://luosky.com/2012/07/20/switch-to-oh-my-zsh/">这些</a></li>
-</ul>
-</li>
-<li><a href="https://github.com/joelthelion/autojump">autojump</a>
-
-<ul>
-<li>快速进行目录跳转</li>
-</ul>
-</li>
-<li>Go2Shell
-
-<ul>
-<li>从 Finder 里直接跳到当前目录的控制台</li>
-</ul>
-</li>
-<li><a href="https://github.com/micha/resty">resty</a>
-
-<ul>
-<li>curl 的替代品</li>
-</ul>
-</li>
-</ul>
-
-
-<h2>笔记</h2>
-
-<ul>
-<li>Evernote</li>
-<li><a href="http://www.mweb.im/">MWeb</a>  <del>Mou</del>
-
-<ul>
-<li>好用的 markdown 编辑器，目前写 blog 也主要用它来写</li>
-</ul>
-</li>
-<li><a href="http://brettterpstra.com/project/nvalt/">nvAlt</a>
-
-<ul>
-<li>evernote的替代品,支持markdown,支持wiki式的笔记链接,更适合用来自己写笔记,evernote则适合当做知识库,用来存别人写的东西.</li>
-</ul>
-</li>
-<li><a href="http://evernote.com/clearly/">Clearly</a>
-
-<ul>
-<li>Evernote的插件,highlight功能非常不错,很适合边看文章边划重点.也是从遥远的年代就希望evernote加上却一直没加上的功能.如果还能加上类似pdf的笔记功能,可以添加一些自己的文字上去就更完美了.</li>
-</ul>
-</li>
-<li><a href="http://www.sublimetext.com/2">Sublime Text 2</a>
-
-<ul>
-<li>神器不解释</li>
-</ul>
-</li>
-</ul>
-
-
-<h2>效率</h2>
-
-<ul>
-<li><a href="http://www.alfredapp.com/">Alfred</a>   spotlight替代品.神器!</li>
-<li><a href="http://pasteapp.me/">Paste</a>  剪贴板管理工具</li>
-<li><a href="http://manytricks.com/witch/">Witch</a> 窗口切换应用,我主要用来切换当前应用的多个窗口.和系统自带的区别是可以显示一个窗口的列表供你选择,而不是直接一个一个切换.</li>
-<li><a href="https://github.com/jigish/slate">slate</a>  窗口布局管理, 可以一键将各个应用的窗口调整到预设的大小.支持多显示器.<a href="https://www.dropbox.com/s/ktl6nwez9s00zff/.slate">我的配置</a></li>
-<li><a href="http://www.boastr.de/">BetterTouchTool</a>  触摸板/键盘/鼠标增强, 支持很多手势和自定义功能. <a href="http://luosky.com/2012/08/06/my-bettertouchtool-config/">我的配置</a></li>
-<li><a href="http://www.noodlesoft.com/hazel">Hazel</a>  根据自定义的规则自动对文件进行分类</li>
-<li><a href="http://www.macbartender.com/">Bartender</a> 隐藏/合并menubar上的图标</li>
-<li><a href="http://homepage.mac.com/khsu/DejaMenu/DejaMenu.html"><del>DejaMenu</del></a>   <del>随时随地呼出菜单栏</del>    改为给菜单栏增加 <code>cmd+shift+?</code> 的全局快捷键来代替</li>
-<li><a href="https://www.rescuetime.com/">RescueTime</a> 记录时间</li>
-<li>Dropbox</li>
-<li><p><a href="https://github.com/lra/mackup">Mackup</a>   备份各个程序的配置文件到Dropbox</p></li>
-<li><p><a href="http://pqrs.org/macosx/keyremap4macbook/pckeyboardhack.html.en">PCKeyboardHack</a>  可将caps lock按钮改成别的按键. 这个没用的按键占据了这么好的键盘位不好好利用实在可惜.建议配合下面的KeyRemap4MacBook使用.</p></li>
-<li><p><a href="http://pqrs.org/macosx/keyremap4macbook/index.html">KeyRemap4MacBook</a>    可自定义按键的映射，将你的键盘 hack 成完全适合你自己习惯的样子。我的配置在<a href="http://luosky.com/2013/08/13/keyremap4macbook/">这里</a></p></li>
-<li><p><a href="https://daisydiskapp.com/">DaisyDisk</a> [<del>Disk Inventory X</del>] 大文件清理</p></li>
-<li><a href="http://macpaw.com/cleanmymac">CleanMyMac 3</a> [<del>GrandPerspective</del>]   磁盘清理</li>
-<li><a href="http://blog.boastr.net/?page_id=79"><del>Second Bar</del></a>   在多个显示器里都显示menu bar</li>
-<li><a href="http://www.trankynam.com/xtrafinder/"><del>XtraFinder</del></a>   Finder强化，支持 tab，显示路径等</li>
-<li><a href="http://infinite-labs.net/afloat/#download"><del>Afloat</del></a> 让某个窗口&#8221;总是在前&#8221;</li>
-<li><del>DTerm</del>    在Finder里command + shift + enter 快速执行命令行</li>
-<li><h2>设计:</h2></li>
-<li>SparkBox
-
-<ul>
-<li> 截图管理</li>
-</ul>
-</li>
-<li><a href="http://wakaba.c3.cx/s/apps/xee.html">Xee</a>
-
-<ul>
-<li> 看图软件</li>
-</ul>
-</li>
-<li><a href="http://derailer.org/paparazzi/">paparazzi</a>
-
-<ul>
-<li> 网页截屏</li>
-</ul>
-</li>
-</ul>
-
-
-<h2>阅读</h2>
-
-<ul>
-<li>Reeder</li>
-<li>Instapaper</li>
-<li>PDF Expert</li>
-<li><a href="http://calibre-ebook.com/download_osx">Calibre</a>
-
-<ul>
-<li> 电子书格式转换</li>
-</ul>
-</li>
-</ul>
-
-
-<h2>Music:</h2>
-
-<ul>
-<li>网易云音乐</li>
-<li>Simplify
-
-<ul>
-<li>统一控制音乐播放器，兼容 iTunes, Spotify, Rdio, Pandora等等</li>
-</ul>
-</li>
-<li>MusicSeekerX
-
-<ul>
-<li> 高音质音乐下载</li>
-</ul>
-</li>
-<li><a href="http://www.soulseekqt.net/news/node/680">Soulseek</a>
-
-<ul>
-<li>音乐下载</li>
-</ul>
-</li>
-</ul>
-
-
-<h3>更新歌词及ID3 tag等:</h3>
-
-<ul>
-<li><a href="http://martianz.cn/dynamiclyrics/">DynamicLyrics</a>
-
-<ul>
-<li>Menubar显示歌词,推荐</li>
-</ul>
-</li>
-<li>Tagalicious
-
-<ul>
-<li>批量更新封面,标题等tag</li>
-</ul>
-</li>
-<li><a href="http://www.macupdate.com/app/mac/26347/nlyrics">nLyrics</a>
-
-<ul>
-<li> (改ID3 tag 编码, 解决windows下的tag在mac下乱码的问题)</li>
-</ul>
-</li>
-<li><a href="http://kebot.me/gituns/">gituns</a></li>
-<li><a href="http://shullian.com/get_lyrical.php">get Lyrical</a></li>
-<li><a href="http://www.jibapps.com/tunesart/download.php?url=tunesart.dmg">TunesArt</a>
-
-<ul>
-<li> 更新mp3的专辑封面</li>
-</ul>
-</li>
-</ul>
-
-</div>
-
-  <footer>
-    
-    
-  </footer>
-
-
-    </article>
-  
-    
-
-
-
-
-
-
-
-
-
-
-  
-    
-
-
-
-
-
-
-
-
-
-
-  
-    
-
-
-
-
-
-
-
-
-
-
-  
   <div class="pagination">
     
       <a class="prev" href="/blog/page/2/">&larr; Older</a>
@@ -1584,7 +1527,7 @@ The hash is a convolution of the first and last eight bytes plus the length of t
 <li class='category'><a href='/blog/categories/music/'>music (9)</a></li>
 <li class='category'><a href='/blog/categories/others/'>others (10)</a></li>
 <li class='category'><a href='/blog/categories/photography/'>photography (8)</a></li>
-<li class='category'><a href='/blog/categories/productivity/'>productivity (3)</a></li>
+<li class='category'><a href='/blog/categories/productivity/'>productivity (7)</a></li>
 <li class='category'><a href='/blog/categories/programming/'>programming (14)</a></li>
 <li class='category'><a href='/blog/categories/reading/'>reading (1)</a></li>
 <li class='category'><a href='/blog/categories/study/'>study (1)</a></li>
@@ -1595,6 +1538,10 @@ The hash is a convolution of the first and last eight bytes plus the length of t
 <section>
   <h1>Recent Posts</h1>
   <ul id="recent_posts">
+    
+      <li class="post">
+        <a href="/2026/12/22/year-end-letter/">AI写给我的年终总结：1万次提交、单月700+ PR、七成自动上线，不熬夜</a>
+      </li>
     
       <li class="post">
         <a href="/2026/12/18/dia-new-splits/">Dia 把分屏升级成了带上下文的 workspace</a>
@@ -1612,9 +1559,6 @@ The hash is a convolution of the first and last eight bytes plus the length of t
         <a href="/2016/02/29/my-reading-flow/">My Reading Flow</a>
       </li>
     
-      <li class="post">
-        <a href="/2013/08/13/keyremap4macbook/">KeyRemap4MacBook</a>
-      </li>
     
     
   </ul>
